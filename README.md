@@ -100,10 +100,11 @@ Spectral rulesets for the provider's contracts.
 
 - [Loopthink API Rules](https://apis.io/rules/loopthink-ai/loopthink-ai-rules/)
 
-#### Security (1)
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
+- [Loopthink Authentication](https://apis.io/security/loopthink-ai/loopthink-ai-authentication/)
 - [Loopthink Domain Security](https://apis.io/security/loopthink-ai/loopthink-ai-domain-security/)
 
 #### Plans and pricing (1)
@@ -126,26 +127,26 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 43.1** — developing · rubric 0.27.0 · scored 2026-12-06
+**Kin Score 31.9** — thin · rubric 0.27.0 · scored 2026-12-06
 
 | Facet | Score |
 |---|---|
 | Discoverability | 57.1 |
-| Contract quality | 43.2 |
-| Contract governance | 79.1 |
+| Contract quality | 18.9 |
+| Contract governance | 22.0 |
 | Operational transparency | 0.0 |
-| Developer ergonomics | 23.8 |
-| Access clarity | 60.0 |
+| Developer ergonomics | 35.7 |
+| Access clarity | 52.6 |
 
-**Agent readiness 20.6** — agent-aware
+**Agent readiness 20.1** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
-| Auth Clarity | — |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
 | OpenAPI Examples | — |
@@ -164,7 +165,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
 
-**Regulatory alignment 17.3** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 22.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/loopthink-ai/](https://apis.io/providers/loopthink-ai/).
 
