@@ -64,18 +64,17 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Loopthink is the hosted AI gateway between Claude, ChatGPT and the systems you already run: Search Console, Google Ads, n8n and your own APIs. One login per person, every call logged. Free for two connectors, Pro from €19.
+Loopthink provides a hosted AI gateway (Model Context Protocol) that connects large language model assistants such as Claude, ChatGPT, and Langdock to business systems via a secure, audited, EU‑hosted service. Users sign in per‑person, each call is logged, and connectors are available for Google Search Console, Google Ads, n8n, HubSpot, Salesforce, Stripe, GitHub, PostgreSQL and many more. The platform offers a free tier for two connectors and paid plans starting at €19 per month, with enterprise options and data‑processing agreements ensuring European sovereignty. Loopthink is operated by TechnologyCircle GmbH in Hamburg, Germany.
 
-**Areas:** AI · Gateway · Integration · SaaS · Automation · Company
+**Areas:** AI · Gateway · Integration · EU-Hosted · SaaS
 
 ## Loopthink on APIs.io
 
 Everything profiled for Loopthink is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/loopthink-ai/](https://apis.io/providers/loopthink-ai/)** — or go straight to one of the APIs or properties below.
 
-### APIs (2)
+### APIs (1)
 
-- [Loopthink Connectors API](https://apis.io/apis/loopthink-ai/loopthink-connectors-api/) — All Loopthink connectors in one place: REST API, your own MCP server, n8n, Google Analytics, Google Ads, Search Console, HubSpot, Salesforce, Stripe,…
-- [Loopthink API](https://apis.io/apis/loopthink-ai/loopthink-ai-api/) — Loopthink API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-05); not the provider's own document.
+- [Loopthink API](https://apis.io/apis/loopthink-ai/loopthink-ai-api/) — Loopthink API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-06); not the provider's own document.
 
 ### Published properties
 
@@ -100,11 +99,10 @@ Spectral rulesets for the provider's contracts.
 
 - [Loopthink API Rules](https://apis.io/rules/loopthink-ai/loopthink-ai-rules/)
 
-#### Security (2)
+#### Security (1)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Loopthink Authentication](https://apis.io/security/loopthink-ai/loopthink-ai-authentication/)
 - [Loopthink Domain Security](https://apis.io/security/loopthink-ai/loopthink-ai-domain-security/)
 
 #### Plans and pricing (1)
@@ -127,33 +125,33 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 31.9** — thin · rubric 0.27.0 · scored 2026-12-06
+**Kin Score 42.0** — developing · rubric 0.30.0 · scored 2026-12-06
 
 | Facet | Score |
 |---|---|
 | Discoverability | 57.1 |
-| Contract quality | 18.9 |
-| Contract governance | 22.0 |
+| Contract quality | 49.0 |
+| Contract governance | 79.1 |
 | Operational transparency | 0.0 |
-| Developer ergonomics | 35.7 |
-| Access clarity | 52.6 |
+| Developer ergonomics | 23.8 |
+| Access clarity | 48.5 |
 
-**Agent readiness 20.1** — agent-aware
+**Agent readiness 17.5** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | — |
-| Auth Clarity | bearer (partial credit) |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
 | Idempotency | — |
 | Error Semantics | — |
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
 | Agent Skills | — |
-| Well Known Catalog | yes |
+| Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
@@ -164,8 +162,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 22.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 15.5** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/loopthink-ai/](https://apis.io/providers/loopthink-ai/).
 
